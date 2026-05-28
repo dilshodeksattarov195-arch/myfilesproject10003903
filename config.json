@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingcarse",
+        "uuid": 32949126,
+        "checksum": "1m29iq"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
